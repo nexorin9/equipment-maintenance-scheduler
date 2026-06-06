@@ -1,0 +1,11 @@
+=== Equipment Maintenance Scheduler Benchmark Report ===
+Date: 2026-06-06
+Dataset: 100 devices
+Teams: 3
+---
+Solve Status: OPTIMAL
+Solve Time: 0.36 seconds
+Schedules Generated: 3
+Overdue Equipment: 0
+---
+Validation: PASS (at least FEASIBLE solution found within 600s)
